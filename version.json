@@ -1,1 +1,7 @@
-{"versionCode": 37, "versionName": "4.27", "apkUrl": "https://github.com/kerolous-seif/gps-points/releases/download/v4.27/GPS-Points-v4.27.apk", "sha256": "c407d457b3760fe7b7a792605526353505f20caff231e29fd0478ab2e2c587de", "notes": "A new device now waits for approval before it can upload, and the manager can approve or revoke any device from the manager page. Nothing changes on a device that is already approved. Updates keep your data."}
+{
+ "versionCode": 63,
+ "versionName": "4.28",
+ "apkUrl": "https://github.com/kerolous-seif/gps-points/releases/download/v4.28/GPS-Points-v4.28-vc63.apk",
+ "sha256": "ec66c3e539e97d61ea13b2b338b0248e1139947436a5cd8edce5101556ae82c1",
+ "notes": "Capture reads the device fix directly and shows it at once, keeps upgrading to a fresher fix for 5 seconds, and always shows the real accuracy. The name field keeps focus while the screen updates. Counters are computed from the same list you see. App logs go to the assistant, not email. Updates keep your data."
+}
